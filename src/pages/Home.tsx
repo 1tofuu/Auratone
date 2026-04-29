@@ -26,9 +26,9 @@ const Home = () => {
         {/* Abstract Background Elements */}
         <div className="absolute inset-0 bg-grid-pattern dark:bg-grid-pattern-dark opacity-40 dark:opacity-20 pointer-events-none [mask-image:radial-gradient(ellipse_at_center,black,transparent_80%)]"></div>
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gradient-to-tr from-primary-200/40 via-indigo-200/20 to-transparent dark:from-primary-600/10 dark:via-indigo-600/10 rounded-full blur-[100px] pointer-events-none"></div>
-        
+
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
-          <motion.div 
+          <motion.div
             variants={containerVariants}
             initial="hidden"
             animate="visible"
@@ -38,16 +38,16 @@ const Home = () => {
               <Sparkles className="w-4 h-4 text-primary-600 dark:text-primary-400" />
               <span className="text-xs font-semibold uppercase tracking-widest text-slate-600 dark:text-slate-300">The New Standard in Style</span>
             </motion.div>
-            
+
             <motion.h1 variants={itemVariants} className="text-6xl md:text-8xl font-display font-medium mb-6 leading-[1.05] tracking-tighter text-slate-900 dark:text-white">
               Your Perfect Palette, <br />
               <span className="text-gradient dark:text-gradient-gold font-semibold">Decoded by AI.</span>
             </motion.h1>
-            
+
             <motion.p variants={itemVariants} className="text-xl md:text-2xl text-slate-500 dark:text-slate-400 mb-10 max-w-2xl leading-relaxed tracking-tight">
               Upload a single photo and our vision model will mathematically determine your exact seasonal color profile in seconds.
             </motion.p>
-            
+
             <motion.div variants={itemVariants} className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 items-center">
               <Link to="/upload" className="inline-flex justify-center items-center px-8 py-4 bg-[#0a0a0a] dark:bg-white text-white dark:text-[#0a0a0a] rounded-full font-medium text-lg hover:scale-[1.02] transition-transform duration-300 premium-shadow-dark dark:shadow-none group border border-white/10 dark:border-transparent w-full sm:w-auto">
                 Get Your Analysis
@@ -58,8 +58,8 @@ const Home = () => {
               </a>
             </motion.div>
           </motion.div>
-          
-          <motion.div 
+
+          <motion.div
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.6, type: 'spring', stiffness: 50 }}
@@ -68,13 +68,13 @@ const Home = () => {
             {/* Minimalist Device/App UI Showcase */}
             <div className="rounded-3xl overflow-hidden glass dark:glass-dark premium-shadow dark:shadow-none border border-white/80 dark:border-white/10 p-2 md:p-4 bg-white/30 dark:bg-black/30">
               <div className="rounded-2xl overflow-hidden bg-white dark:bg-[#0a0a0a] relative aspect-[16/9] md:aspect-[21/9]">
-                <img 
-                  src="https://images.unsplash.com/photo-1600096194534-95cf5ece04cf?q=80&w=2000&auto=format&fit=crop" 
-                  alt="App Interface" 
+                <img
+                  src="https://images.unsplash.com/photo-1600096194534-95cf5ece04cf?q=80&w=2000&auto=format&fit=crop"
+                  alt="App Interface"
                   className="w-full h-full object-cover object-center opacity-90 dark:opacity-70"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-white dark:from-[#0a0a0a] via-white/50 dark:via-[#0a0a0a]/50 to-transparent"></div>
-                
+
                 {/* Floating UI Elements over the hero image */}
                 <div className="absolute bottom-6 md:bottom-10 left-6 md:left-10 glass-panel dark:glass-dark premium-shadow rounded-2xl p-6 border border-white/60 dark:border-white/10 bg-white/60 dark:bg-black/60 backdrop-blur-xl flex flex-col md:flex-row items-start md:items-center gap-6 max-w-sm md:max-w-lg transition-transform hover:scale-[1.02] duration-500">
                   <div className="flex-shrink-0">
@@ -116,7 +116,7 @@ const Home = () => {
             <h2 className="text-4xl md:text-5xl font-display font-medium mb-6 tracking-tight dark:text-white">Flawless analysis in seconds.</h2>
             <p className="text-xl text-slate-500 dark:text-slate-400 tracking-tight">Our proprietary pipeline combines computer vision and color theory to deliver results previously only available through high-end consultations.</p>
           </div>
-          
+
           <div className="grid md:grid-cols-3 gap-8">
             {[
               {
@@ -151,7 +151,7 @@ const Home = () => {
       <section className="py-32 bg-[#0a0a0a] text-white relative overflow-hidden transition-colors duration-500">
         <div className="absolute inset-0 bg-grid-pattern-dark opacity-20 pointer-events-none [mask-image:linear-gradient(to_bottom,transparent,black,transparent)]"></div>
         <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-gradient-to-bl from-indigo-500/20 via-primary-500/10 to-transparent rounded-full blur-[120px] pointer-events-none"></div>
-        
+
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid lg:grid-cols-2 gap-20 items-center">
             <div>
@@ -165,7 +165,7 @@ const Home = () => {
               <p className="text-xl text-slate-400 mb-10 leading-relaxed font-light tracking-tight">
                 Wearing suboptimal colors actively drains your appearance. Our tool provides the definitive blueprint to your personal color harmony.
               </p>
-              
+
               <div className="space-y-6">
                 {[
                   "Discover your unique seasonal color profile",
@@ -182,15 +182,15 @@ const Home = () => {
                 ))}
               </div>
             </div>
-            
+
             <div className="relative h-[600px] w-full rounded-3xl overflow-hidden glass-dark premium-shadow-dark border border-white/10 group">
-              <img 
-                src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=800&auto=format&fit=crop" 
-                alt="Style" 
-                className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity duration-700" 
+              <img
+                src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=800&auto=format&fit=crop"
+                alt="Style"
+                className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-transparent"></div>
-              
+
               <div className="absolute bottom-0 left-0 w-full p-8">
                 <div className="glass-dark border border-white/10 rounded-2xl p-6 backdrop-blur-2xl">
                   <div className="flex justify-between items-end">

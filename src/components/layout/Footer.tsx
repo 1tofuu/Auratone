@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Sparkles, Coffee, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import qrImage from '../../pages/img/qr.jpg';
+
 
 const Footer = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -96,7 +98,7 @@ const Footer = () => {
 
               <div className="p-8 flex flex-col items-center bg-slate-50 dark:bg-slate-900">
                 <div className="bg-white p-3 rounded-2xl shadow-md border border-slate-200 dark:border-slate-700 w-48 h-48 mb-6">
-                  <img src="/qr.jpg" alt="Donation QR Code" className="w-full h-full object-contain rounded-xl" />
+                  <img src={qrImage} alt="Donation QR Code" className="w-full h-full object-contain rounded-xl" />
                 </div>
 
                 <p className="text-slate-500 dark:text-slate-400 text-sm text-center font-medium">
